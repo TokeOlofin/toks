@@ -1,0 +1,83 @@
+/* Pink theme */
+.bg-pink {
+    background-color: #ff4d94 !important;
+  }
+  
+  .btn-pink {
+    background-color: #ff4d94;
+    color: white;
+    border: none;
+  }
+  
+  .btn-pink:hover {
+    background-color: #e03e81;
+    color: white;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f6;
+  }
+  
+  .post-card a {
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .post-card a:hover {
+    color: #ff4d94;
+  }
+  
+  .meta {
+    font-size: 0.85rem;
+    color: #666;
+  }
+  
+  .sidebar {
+    background-color: #fff;
+  }
+  
+  .sidebar a {
+    color: #ff4d94;
+  }
+  
+  .sidebar a:hover {
+    text-decoration: underline;
+  }
+
+  .post-image {
+    width: 100%;        /* Makes the image take full width of container */
+    border-radius: 8px; /* Rounded corners like the cards */
+    margin-bottom: 1rem; /* Space below the image */
+    object-fit: cover;  /* Keeps the image proportions neat */
+  }
+/* Mobile styles for screens smaller than 768px */
+@media (max-width: 768px) {
+    .row {
+      flex-direction: column; /* Stack main content and sidebar */
+    }
+  
+    .post-card {
+      margin-bottom: 1.5rem; /* Space between cards */
+    }
+  
+    .post-image {
+      width: 100%; /* Ensure images fit container */
+      height: auto;
+    }
+  
+    .container {
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+  
+    .navbar .navbar-nav {
+      text-align: center; /* Center links in collapsed menu */
+    }
+  
+    .sidebar {
+      margin-top: 2rem; /* Space above sidebar when stacked */
+    }
+  }
+    
+  
